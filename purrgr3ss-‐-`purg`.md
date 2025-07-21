@@ -1,4 +1,4 @@
-# 🐾 purg
+# 🐾 purg --help
 
 ## Install
 
