@@ -14,4 +14,4 @@ plog --help
 
 ## Subcommands
 
-<!-- Coming soon... -->
+Coming soon...
