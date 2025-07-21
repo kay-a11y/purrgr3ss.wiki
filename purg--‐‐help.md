@@ -1,5 +1,3 @@
-# 🐾 purg --help
-
 ## Install
 
 From the repo root:
