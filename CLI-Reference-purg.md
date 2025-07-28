@@ -1,17 +1,67 @@
-## Install
+# 🐾 purg
 
-From the repo root:
+## Command map
 
-```bash
-pip install -e .
+```yaml
+Usage: purg [OPTIONS] COMMAND [ARGS]...
+
+  purrgress: CLI tools for boards, dates, archiving.
+
+Options:
+  --help  Show this message and exit.
+
+Commands:
+  archive   Move completed tasks from ACTIVE block in src to a month...
+  clean     Clean one or many FILES.
+  purrdate  Update markdown with current date tokens and/or anchored date...
 ```
 
-Run:
+## Workflow
 
-```bash
-purg --help
-purg purrdate --write # initialize date tags
-```
+1. Style first
+
+    Plug in `assets/css/purrgress.css` (or your tweaked fork) to your Markdown previewer. (I use `Markdown Preview Enhanced` in VS Code.)
+
+2. Customize badges & tags
+
+    Here we have template for each.
+
+    * Badges → [`docs/badges.md`](docs/badges.md)
+    * Tags → [`docs/tags.md`](docs/tags.md)
+
+3. Plan the day
+    Edit your 🐾 **purrboard** → `docs/purrboard.md` with fresh tasks, moods, and tags.
+
+4. Initialize date tags
+
+    ```bash
+    purg purrdate --w
+    ```
+
+    This initializes and updates [purrboard.md](docs/purrboard.md) date tags (learn details in [purg purrdate](#purg-purrdate)).
+
+5. Archive
+
+    Tick tasks, then ship them to the archive:
+
+    ```bash
+    purg archive
+    ```
+
+    Sample output:
+
+    ```txt
+    📤 Archived 2 items to docs/archived.md
+    🧹 Removed 2 items from docs/purrboard.md
+    ```
+
+6. Bonus: Clean punctuation
+
+    Normalize curly quotes, em‑dashes, etc. in any Markdown files.
+
+    ```bash
+    purg clean path/to/your/file.md -w
+    ```
 
 ## Subcommands
 
@@ -155,10 +205,3 @@ See:
 
 * [`docs/badges.md`](docs/badges.md)
 * [`docs/tags.md`](docs/tags.md)
-
-## Dev Notes
-
-* Works best with VS Code + Markdown Preview Enhanced (or similar markdown render).
-* Apply custom CSS under `docs/assets/css/purrgress.css` to markdown render.
-* All paths resolved relative to repo root; CLI accepts forward‑slash paths.
-* Editable install means code changes are picked up without reinstall, unless you change dependencies.
