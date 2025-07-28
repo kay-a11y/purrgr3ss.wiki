@@ -1,5 +1,3 @@
-# 🐾 purg
-
 ## Command map
 
 ```yaml
