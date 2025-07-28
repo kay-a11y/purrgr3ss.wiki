@@ -176,11 +176,15 @@ Here's an example workflow:
     🌅  Wake set to 08:00
     ```
 
+    Output:
+
     Sleep:
 
     ```bash
     plog sleep 23:00
     ```
+
+    Output:
 
     ```txt
     🌙  Sleep set to 23:00
