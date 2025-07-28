@@ -1,6 +1,6 @@
 # Welcome to the purrgr3ss wiki!
 
-## 📚 Docs
+## Docs
 * [[Home]]
 * [[Installation]]
 * **CLI Reference**
