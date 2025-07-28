@@ -1,5 +1,3 @@
-# 🐾 plog
-
 ## Quick-start (30 sec)
 
 | Goal                 | One-liner                        |
