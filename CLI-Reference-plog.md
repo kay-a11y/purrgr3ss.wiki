@@ -195,7 +195,9 @@ Here's an example workflow:
 The color‑bar tops out at 90 min / 120 min or anything else over normal 60 min.
 
 <p align="center">
-  <img src="assets/img/wrong_colorbar.png" alt="wrong color-bar"/>
+  <img src="https://github.com/kay-a11y/purrgr3ss/blob/main/assets/img/wrong_colorbar.png"
+       alt="wrong color-bar"
+       height="500"/>
 </p>
 
 This is caused of *for at least one hour block, the same minutes were counted twice*. That happens when two (or more) recorded spans for the same day / time **overlap**.
