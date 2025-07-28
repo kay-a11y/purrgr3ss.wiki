@@ -187,3 +187,32 @@ Here's an example workflow:
     ```txt
     🌙  Sleep set to 23:00
     ```
+
+## Troubleshooting
+
+### Why does one hour show 90 min
+
+The color‑bar tops out at 90 min / 120 min or anything else over normal 60 min.
+
+<p align="center">
+  <img src="assets/img/wrong_colorbar.png" alt="wrong color-bar"/>
+</p>
+
+This is caused of *for at least one hour block, the same minutes were counted twice*. That happens when two (or more) recorded spans for the same day / time **overlap**.
+
+Example:
+
+```yaml
+...
+spans:
+  - 15:52-17:46
+  - 17:13-17:22      # ← inside the first one
+```
+
+A couple of overlaps later and one hour can reach 120.
+
+**Fix:**
+
+If you are hand‑editing, make sure spans on the same day don't intersect (especially the day you worked overnight). Clean up the overlaps and the color bar will settle back to a tidy 60‑minute cap.
+
+If log with pure CLI, it normally blocks overlaps. Please open an issue (or flex with a PR) if you catch a case it misses.
