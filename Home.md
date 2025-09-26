@@ -1,4 +1,4 @@
-# Welcome to the purrgr3ss wiki!
+Welcome to the purrgr3ss wiki!
 
 ## Docs
 * [[Home]]
